@@ -1,6 +1,8 @@
 # Hi, I'm Amir Babić 👋
 
-**DevOps & Cloud Engineer · Digital Transformation & eGovernment** · Sarajevo, Bosnia and Herzegovina
+**DevOps & Cloud Engineer 
+Digital Transformation & eGovernment** 
+Sarajevo, Bosnia and Herzegovina
 
 I work at the intersection of technology and organizations, building reliable cloud platforms and helping institutions and companies work smarter.
 
