@@ -31,7 +31,7 @@ Generates the CA, server and client certificates, stores them in ACM and SSM Par
 ![Stars](https://img.shields.io/github/stars/babicamir/terraform-aws-vpn-client?style=flat)
 ![Forks](https://img.shields.io/github/forks/babicamir/terraform-aws-vpn-client?style=flat)
 
-➡️ Client projects, eGovernment work and case studies: [babicamir.github.io/projekti](https://babicamir.github.io/projekti/)
+➡️ Client projects, eGovernment work and case studies: [babicamir.github.io/projects](https://babicamir.github.io/projects/)
 
 ---
 
